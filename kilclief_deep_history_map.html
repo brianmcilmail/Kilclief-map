@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_656329d2eb01e2df889b8d160414e1c9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_656329d2eb01e2df889b8d160414e1c9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_656329d2eb01e2df889b8d160414e1c9 = L.map(
+                "map_656329d2eb01e2df889b8d160414e1c9",
+                {
+                    center: [54.319, -5.571],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8b1649b4f936411b78aa8461a5a57843 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var marker_aab7aa7d8023a0933ec21bb662d17894 = L.marker(
+                [54.3175326, -5.558214],
+                {}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var icon_7ffe4ecc427563f540fad357a132a59a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_aab7aa7d8023a0933ec21bb662d17894.setIcon(icon_7ffe4ecc427563f540fad357a132a59a);
+        
+    
+        var popup_dcd62521403fd62aa37564cd707d4637 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0b4d7c304a87d9f984a7b490a39317a7 = $(`<div id="html_0b4d7c304a87d9f984a7b490a39317a7" style="width: 100.0%; height: 100.0%;">Blue Dot Plot (Your Land)</div>`)[0];
+            popup_dcd62521403fd62aa37564cd707d4637.setContent(html_0b4d7c304a87d9f984a7b490a39317a7);
+        
+
+        marker_aab7aa7d8023a0933ec21bb662d17894.bindPopup(popup_dcd62521403fd62aa37564cd707d4637)
+        ;
+
+        
+    
+    
+            var marker_616f36b44a9a96cc778035e26e8efb05 = L.marker(
+                [54.3206986, -5.5838086],
+                {}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var icon_029971b3b7749f74259b7270e8e5c860 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_616f36b44a9a96cc778035e26e8efb05.setIcon(icon_029971b3b7749f74259b7270e8e5c860);
+        
+    
+        var popup_9a91a0c062659a98d26061038062c2f9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8576afe06ece07d1886307b5210847c8 = $(`<div id="html_8576afe06ece07d1886307b5210847c8" style="width: 100.0%; height: 100.0%;">Red Pin Plot (Your Land)</div>`)[0];
+            popup_9a91a0c062659a98d26061038062c2f9.setContent(html_8576afe06ece07d1886307b5210847c8);
+        
+
+        marker_616f36b44a9a96cc778035e26e8efb05.bindPopup(popup_9a91a0c062659a98d26061038062c2f9)
+        ;
+
+        
+    
+    
+            var marker_af958fe7f7a58db322c9b35ed67c8924 = L.marker(
+                [54.31795, -5.55895],
+                {}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var icon_c08fe65cddf0e426f3b9d611b46d1949 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_af958fe7f7a58db322c9b35ed67c8924.setIcon(icon_c08fe65cddf0e426f3b9d611b46d1949);
+        
+    
+        var popup_031d821f5ad4df598cd1a7509dcd8a63 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c5149f06f43d464d74bd2c369aafa7be = $(`<div id="html_c5149f06f43d464d74bd2c369aafa7be" style="width: 100.0%; height: 100.0%;">Kilclief Churchyard (Probable Lost Cross Site)</div>`)[0];
+            popup_031d821f5ad4df598cd1a7509dcd8a63.setContent(html_c5149f06f43d464d74bd2c369aafa7be);
+        
+
+        marker_af958fe7f7a58db322c9b35ed67c8924.bindPopup(popup_031d821f5ad4df598cd1a7509dcd8a63)
+        ;
+
+        
+    
+    
+            var marker_17374791b861c3d8f0efdad295717aad = L.marker(
+                [54.31825, -5.5594],
+                {}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var icon_c3c25803797b86f9b83515da8a7c79f3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_17374791b861c3d8f0efdad295717aad.setIcon(icon_c3c25803797b86f9b83515da8a7c79f3);
+        
+    
+        var popup_524fc67c23fb36a7a8ba5fbb1441a088 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e042ad2ff527567ecc8f5bf6b4206fa6 = $(`<div id="html_e042ad2ff527567ecc8f5bf6b4206fa6" style="width: 100.0%; height: 100.0%;">Kilclief Castle</div>`)[0];
+            popup_524fc67c23fb36a7a8ba5fbb1441a088.setContent(html_e042ad2ff527567ecc8f5bf6b4206fa6);
+        
+
+        marker_17374791b861c3d8f0efdad295717aad.bindPopup(popup_524fc67c23fb36a7a8ba5fbb1441a088)
+        ;
+
+        
+    
+    
+            var marker_76e405005420654c9f242dce53e8d4cc = L.marker(
+                [54.3166, -5.5559],
+                {}
+            ).addTo(map_656329d2eb01e2df889b8d160414e1c9);
+        
+    
+            var icon_d31acb47105a16b12fb7f130e1c63384 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_76e405005420654c9f242dce53e8d4cc.setIcon(icon_d31acb47105a16b12fb7f130e1c63384);
+        
+    
+        var popup_c758f7c153faa9bfdd0cfa0c5f5bb1fa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5bd8d9bfd0f1a852a21f2f11e01214ba = $(`<div id="html_5bd8d9bfd0f1a852a21f2f11e01214ba" style="width: 100.0%; height: 100.0%;">Possible Viking Landing Spot</div>`)[0];
+            popup_c758f7c153faa9bfdd0cfa0c5f5bb1fa.setContent(html_5bd8d9bfd0f1a852a21f2f11e01214ba);
+        
+
+        marker_76e405005420654c9f242dce53e8d4cc.bindPopup(popup_c758f7c153faa9bfdd0cfa0c5f5bb1fa)
+        ;
+
+        
+    
+</script>
+</html>
